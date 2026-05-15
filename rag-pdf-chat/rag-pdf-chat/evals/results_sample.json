@@ -1,0 +1,11 @@
+{
+  "total_questions": 5,
+  "passed": 4,
+  "pass_rate": 0.8,
+  "avg_score": 0.75,
+  "avg_latency_s": 1.87,
+  "avg_tokens_per_query": 1640,
+  "citation_rate": 1.0,
+  "avg_chunk_relevance": 0.623,
+  "_note": "Sample results — run eval_pipeline.py with your own PDF to generate real scores"
+}
